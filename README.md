@@ -45,7 +45,7 @@ Plataforma de rendimiento deportivo que se conecta por Bluetooth LE a sensores d
 - 🚀 **CI/CD:** GitHub Actions y Azure DevOps, versionado unificado con release-please, firma y publicación en App Store y Google Play.
 - 🛰️ **Observabilidad y calidad:** Sentry en desktop y mobile, testing, code review diario y documentación técnica.
 
-### 🏠 Mobile / Full Stack Developer — [Live4Life](https://www.linkedin.com/company/live4life) · 🇪🇸 *(part-time)*
+### 🏠 Mobile / Full Stack Developer — [Live4Life](https://www.linkedin.com/company/live4life) · 🇪🇸 
 `12/2025 – actualidad` · *Property Management*
 
 - Desarrollo de la **app móvil** y de la **nueva web app** sobre un backend **NestJS + GraphQL** (Apollo Server / Client) y MySQL.
